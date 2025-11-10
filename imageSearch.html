@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Image Search</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+    </style>
+</head>
+
+<body>
+    <div class="links">
+        <a href="index.html">Google Search</a>
+    </div>
+
+    <div class="container">
+
+        <div id="image_center" alt="Google">
+            <img class="image" src="googleLogo.png" />
+            <span id="text">Images</span>
+        </div>
+
+        <form id="search" action="https://www.google.com/search" method="get">
+
+            <div class="search_container">
+                <img id="magnifier" src="icon.png" alt="Search Icon" />
+                <input id="image_search_field" class="search_field" type="text" name="q" autocomplete="off">
+            </div>
+
+            <div>
+                <button class="btn_primary" type="submit">Google Search</button>
+            </div>
+            <input type="hidden" name="tbm" value="isch">
+
+        </form>
+    </div>
+</body>
+</html>
